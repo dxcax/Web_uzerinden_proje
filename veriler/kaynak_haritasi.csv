@@ -1,0 +1,5 @@
+﻿kategori,sekme,url,sayfa_sayisi,cekilecek_veriler
+Kuyruklu Yıldızlar,Objects > Comets,https://theskylive.com/comets,8,"Kart alanları: kuyruklu yıldız adı, Magnitude, Coma Diameter, Tail Length, Observation Date, Apparent koordinatı, J2000 koordinatı, bulunduğu takımyıldız. Sayfalama: /comets?p=2...p=8"
+Asteroidler ve Cüce Gezegenler,Objects > Asteroids and Dwarf Planets,https://theskylive.com/asteroids-and-dwarf-planets,8,"Kart/tablo alanları: asteroid veya cüce gezegen adı, Magnitude, Distance/uzaklık bilgisi, Apparent/J2000 koordinatları, takımyıldız bilgisi. Sayfalama: /asteroids-and-dwarf-planets?p=2...p=8"
+Yakın Dünya Cisimleri,Objects > Near Earth Objects,https://theskylive.com/near-earth-objects,6,"HTML tablo alanları: Asteroid Name, Date and Time of Closest Approach, Kilometers (km), Lunar Distance (LD), Astronomical Units (AU), Approach Relative Speed km/s. Sayfalama: /near-earth-objects?p=2...p=6"
+Gezegenler ve Büyük Gök Cisimleri,Objects > Planets,https://theskylive.com/planets,1,"Kart alanları: Sun, Moon ve gezegen adları; Magnitude, Apparent koordinatları, J2000 koordinatları ve varsa konum/görünürlük metinleri."

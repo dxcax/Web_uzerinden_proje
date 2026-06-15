@@ -1,0 +1,20 @@
+Kaynakça
+
+1. TheSkyLive - Comets
+   https://theskylive.com/comets
+   Kullanım: Kuyruklu yıldız adı, magnitude, coma çapı, kuyruk uzunluğu, gözlem tarihi ve koordinat alanlarının çekilmesi.
+
+2. TheSkyLive - Asteroids and Dwarf Planets
+   https://theskylive.com/asteroids-and-dwarf-planets
+   Kullanım: Asteroid ve cüce gezegen liste verilerinin çekilmesi.
+
+3. TheSkyLive - Near Earth Objects
+   https://theskylive.com/near-earth-objects
+   Kullanım: Dünya'ya yakın gök cisimleri ve yakın geçiş verilerinin çekilmesi.
+
+4. TheSkyLive - Planets
+   https://theskylive.com/planets
+   Kullanım: Gezegenler ve büyük Güneş Sistemi cisimlerine ait görünürlük/konum bilgilerinin çekilmesi.
+
+5. Python Libraries
+   requests, BeautifulSoup, pandas, matplotlib, plotly, streamlit, sqlite3.

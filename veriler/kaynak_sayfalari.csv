@@ -1,0 +1,24 @@
+﻿kategori,sekme,url,status_code,basarili,hata,html_path,kart_sayisi,tablo_sayisi
+Kuyruklu Yıldızlar,Objects > Comets,https://theskylive.com/comets,200,True,,veriler\html_kaynaklar\Kuyruklu_Y_ld_zlar_1.html,20,6
+Kuyruklu Yıldızlar,Objects > Comets,https://theskylive.com/comets?p=2,200,True,,veriler\html_kaynaklar\Kuyruklu_Y_ld_zlar_2.html,20,6
+Kuyruklu Yıldızlar,Objects > Comets,https://theskylive.com/comets?p=3,200,True,,veriler\html_kaynaklar\Kuyruklu_Y_ld_zlar_3.html,18,6
+Kuyruklu Yıldızlar,Objects > Comets,https://theskylive.com/comets?p=4,200,True,,veriler\html_kaynaklar\Kuyruklu_Y_ld_zlar_4.html,20,6
+Kuyruklu Yıldızlar,Objects > Comets,https://theskylive.com/comets?p=5,200,True,,veriler\html_kaynaklar\Kuyruklu_Y_ld_zlar_5.html,20,6
+Kuyruklu Yıldızlar,Objects > Comets,https://theskylive.com/comets?p=6,200,True,,veriler\html_kaynaklar\Kuyruklu_Y_ld_zlar_6.html,20,6
+Kuyruklu Yıldızlar,Objects > Comets,https://theskylive.com/comets?p=7,200,True,,veriler\html_kaynaklar\Kuyruklu_Y_ld_zlar_7.html,19,6
+Kuyruklu Yıldızlar,Objects > Comets,https://theskylive.com/comets?p=8,200,True,,veriler\html_kaynaklar\Kuyruklu_Y_ld_zlar_8.html,20,6
+Asteroidler ve Cüce Gezegenler,Objects > Asteroids and Dwarf Planets,https://theskylive.com/asteroids-and-dwarf-planets,200,True,,veriler\html_kaynaklar\Asteroidler_ve_C_ce_Gezegenler_1.html,20,6
+Asteroidler ve Cüce Gezegenler,Objects > Asteroids and Dwarf Planets,https://theskylive.com/asteroids-and-dwarf-planets?p=2,200,True,,veriler\html_kaynaklar\Asteroidler_ve_C_ce_Gezegenler_2.html,20,6
+Asteroidler ve Cüce Gezegenler,Objects > Asteroids and Dwarf Planets,https://theskylive.com/asteroids-and-dwarf-planets?p=3,200,True,,veriler\html_kaynaklar\Asteroidler_ve_C_ce_Gezegenler_3.html,20,6
+Asteroidler ve Cüce Gezegenler,Objects > Asteroids and Dwarf Planets,https://theskylive.com/asteroids-and-dwarf-planets?p=4,200,True,,veriler\html_kaynaklar\Asteroidler_ve_C_ce_Gezegenler_4.html,1,6
+Asteroidler ve Cüce Gezegenler,Objects > Asteroids and Dwarf Planets,https://theskylive.com/asteroids-and-dwarf-planets?p=5,200,True,,veriler\html_kaynaklar\Asteroidler_ve_C_ce_Gezegenler_5.html,0,6
+Asteroidler ve Cüce Gezegenler,Objects > Asteroids and Dwarf Planets,https://theskylive.com/asteroids-and-dwarf-planets?p=6,200,True,,veriler\html_kaynaklar\Asteroidler_ve_C_ce_Gezegenler_6.html,0,6
+Asteroidler ve Cüce Gezegenler,Objects > Asteroids and Dwarf Planets,https://theskylive.com/asteroids-and-dwarf-planets?p=7,200,True,,veriler\html_kaynaklar\Asteroidler_ve_C_ce_Gezegenler_7.html,0,6
+Asteroidler ve Cüce Gezegenler,Objects > Asteroids and Dwarf Planets,https://theskylive.com/asteroids-and-dwarf-planets?p=8,200,True,,veriler\html_kaynaklar\Asteroidler_ve_C_ce_Gezegenler_8.html,0,6
+Yakın Dünya Cisimleri,Objects > Near Earth Objects,https://theskylive.com/near-earth-objects,200,True,,veriler\html_kaynaklar\Yak_n_D_nya_Cisimleri_1.html,0,158
+Yakın Dünya Cisimleri,Objects > Near Earth Objects,https://theskylive.com/near-earth-objects?p=2,200,True,,veriler\html_kaynaklar\Yak_n_D_nya_Cisimleri_2.html,0,158
+Yakın Dünya Cisimleri,Objects > Near Earth Objects,https://theskylive.com/near-earth-objects?p=3,200,True,,veriler\html_kaynaklar\Yak_n_D_nya_Cisimleri_3.html,0,158
+Yakın Dünya Cisimleri,Objects > Near Earth Objects,https://theskylive.com/near-earth-objects?p=4,200,True,,veriler\html_kaynaklar\Yak_n_D_nya_Cisimleri_4.html,0,158
+Yakın Dünya Cisimleri,Objects > Near Earth Objects,https://theskylive.com/near-earth-objects?p=5,200,True,,veriler\html_kaynaklar\Yak_n_D_nya_Cisimleri_5.html,0,158
+Yakın Dünya Cisimleri,Objects > Near Earth Objects,https://theskylive.com/near-earth-objects?p=6,200,True,,veriler\html_kaynaklar\Yak_n_D_nya_Cisimleri_6.html,0,158
+Gezegenler ve Büyük Gök Cisimleri,Objects > Planets,https://theskylive.com/planets,200,True,,veriler\html_kaynaklar\Gezegenler_ve_B_y_k_G_k_Cisimleri_1.html,9,5

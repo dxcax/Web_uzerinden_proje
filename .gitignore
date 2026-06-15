@@ -1,0 +1,20 @@
+# Python arabellek klasörleri
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sanal ortam
+venv/
+env/
+.env
+
+# MacOS / Windows sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# IDE ve Editör klasörleri
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
