@@ -109,3 +109,6 @@ streamlit run app.py
 ## Not
 
 Bu projede rastgele veri üretilmez. Eğer site geçici olarak veri döndürmezse dashboard boş kalabilir; bu durumda `veriler/kaynak_sayfalari.csv` dosyasındaki HTTP durumları kontrol edilmelidir.
+
+<img width="1917" height="1002" alt="image" src="https://github.com/user-attachments/assets/26e3affa-3e1e-429d-bd64-c455f8187d35" />
+
